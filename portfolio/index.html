@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Selected public open-source projects by Paweł Lach.">
+  <meta property="og:title" content="Open-source Portfolio — Paweł Lach">
+  <meta property="og:description" content="A curated overview of public projects in AI, project management and automation.">
+  <title>Open-source Portfolio — Paweł Lach</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <style>
+    :root{color-scheme:dark;--bg:#0d0f12;--panel:#161a20;--line:#28313c;--text:#e8eaf0;--muted:#9aa5b5;--accent:#4fffb0}
+    *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 Inter,system-ui,sans-serif}
+    main{max-width:1050px;margin:0 auto;padding:56px 24px 72px}
+    a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
+    .eyebrow{font:12px 'JetBrains Mono',monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
+    h1{font-size:clamp(2rem,5vw,3.4rem);line-height:1.08;letter-spacing:-.04em;margin:12px 0}
+    .intro{max-width:720px;color:var(--muted);font-size:1.05rem}
+    .meta{display:flex;gap:12px;flex-wrap:wrap;margin:28px 0 42px}
+    .meta span{border:1px solid var(--line);border-radius:999px;padding:7px 12px;color:var(--muted);font-size:.82rem}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:16px}
+    .card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:20px;min-height:190px;display:flex;flex-direction:column}
+    .card h2{font-size:1.1rem;margin:0 0 8px}.card p{margin:0 0 18px;color:var(--muted);font-size:.92rem}
+    .tag{font:11px 'JetBrains Mono',monospace;color:var(--accent);text-transform:uppercase;letter-spacing:.08em;margin-bottom:12px}
+    .card a{margin-top:auto;font-size:.9rem;font-weight:600}
+    footer{margin-top:48px;padding-top:20px;border-top:1px solid var(--line);color:var(--muted);font-size:.85rem}
+    .back{display:inline-block;margin-bottom:28px}
+  </style>
+</head>
+<body>
+<main>
+  <a class="back" href="/">← pawellach.github.io</a>
+  <p class="eyebrow">Selected public work</p>
+  <h1>Open-source portfolio</h1>
+  <p class="intro">A curated selection of public projects exploring practical AI, project management, automation and local-first tooling. This page lists public repositories only; private workspaces and internal audit material are intentionally excluded.</p>
+  <div class="meta"><span>6 public projects</span><span>AI · PM · Automation · Developer tools</span><span>GitHub-hosted source</span></div>
+  <section class="grid" aria-label="Public projects">
+    <article class="card"><div class="tag">AI · Jira · Workflow automation</div><h2>tansaku</h2><p>Self-hostable AI agent for Jira intake and triage, with controlled issue analysis and workflow actions.</p><a href="https://github.com/pawellach/tansaku">View repository →</a></article>
+    <article class="card"><div class="tag">Sales operations · AI skills</div><h2>salesops-foundry</h2><p>A structured toolkit of skills, agents, workflows and playbooks supporting sales operations from ICP through forecasting.</p><a href="https://github.com/pawellach/salesops-foundry">View repository →</a></article>
+    <article class="card"><div class="tag">Project management · Prompt engineering</div><h2>pm-ai-prompts</h2><p>A reusable library of prompts and practical AI skills for project and programme management work.</p><a href="https://github.com/pawellach/pm-ai-prompts">View repository →</a></article>
+    <article class="card"><div class="tag">Local AI · Windows · PowerShell</div><h2>local-ai-environment</h2><p>PowerShell toolkit for setting up and maintaining a local AI environment with Ollama and Open WebUI.</p><a href="https://github.com/pawellach/local-ai-environment">View repository →</a></article>
+    <article class="card"><div class="tag">AI · Trend intelligence</div><h2>trends-monitor</h2><p>Automated monitoring and summarisation of emerging technology and AI trends.</p><a href="https://github.com/pawellach/trends-monitor">View repository →</a></article>
+    <article class="card"><div class="tag">AI · Portfolio management</div><h2>portfolio-control-agent</h2><p>An assistant concept for portfolio visibility, Jira signals and structured project briefings.</p><a href="https://github.com/pawellach/portfolio-control-agent">View repository →</a></article>
+  </section>
+  <footer>Maintained by Paweł Lach · <a href="https://github.com/pawellach">GitHub profile</a> · <a href="https://www.linkedin.com/in/l2studio">LinkedIn</a></footer>
+</main>
+</body>
+</html>
